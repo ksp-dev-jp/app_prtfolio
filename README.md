@@ -42,3 +42,13 @@
 | place-paddies.webp | irregular_paddies.png |
 | place-islet.webp | islet_reference_high_tide.png |
 | place-cave.webp | cave_cliff_overview.png |
+
+## 白鷺丸（2026-12-20）
+
+作品一覧の6番目に掲載しています。紹介ページの公開URL： https://ksp-dev-jp.github.io/app_prtfolio/shirasagimaru/
+
+開発プロジェクト `F:\app_neko_edo` の決めごと（`docs/story.md`・`docs/stage_plan.md`・`docs/weapons.md`・`docs/credits.md`・`docs/sale_license_check.md`）に合わせて内容を書いています。物語・出来事・武器の形と性能・ステージの舞台は、元の資料と同じく暫定・想像として扱います。
+
+- 画像は `docs/` のゲーム画面（`screens/src/bg_dusk.png`、`stage01_shots/`、`weapon_shots/`、`hero_cat/captures/`、`renders/zone_g/`）を 1280×720 の WebP（quality 84）に変換したもの
+- ステージを選ぶ画面と作品一覧のサムネイル（タイトル画面）は、`docs/screens/` の画面の案で、ゲームにはまだ組み込まれていない
+- 人のモデルは AI（Tencent HY 3D Global）で生成したもののため、利用規約に合わせてクレジットに明記
