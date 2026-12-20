@@ -4,7 +4,7 @@
 
 `index.html` をブラウザで開くと内容を確認できます。GitHub Pages では `main` ブランチのルートを公開元に設定します。
 
-## 島ねこの夏休み（仮）
+## 猫と夏の日（旧「島ねこの夏休み（仮）」）
 
 作品一覧の5番目に掲載しています。紹介LPの公開URL： https://ksp-dev-jp.github.io/app_prtfolio/shimaneko-summer/
 
@@ -52,3 +52,11 @@
 - 画像は `docs/` のゲーム画面（`screens/src/bg_dusk.png`、`stage01_shots/`、`weapon_shots/`、`hero_cat/captures/`、`renders/zone_g/`）を 1280×720 の WebP（quality 84）に変換したもの
 - ステージを選ぶ画面と作品一覧のサムネイル（タイトル画面）は、`docs/screens/` の画面の案で、ゲームにはまだ組み込まれていない
 - 人のモデルは AI（Tencent HY 3D Global）で生成したもののため、利用規約に合わせてクレジットに明記
+
+## 「猫と夏の日」への改題（2026-12-20）
+
+ゲームの題名が「猫と夏の日」に決まったため、紹介ページの題名・作品一覧のカードを改めました。URL（`shimaneko-summer/`）はそのままです。
+
+- 題名はゲームのタイトル画面と同じ書体 Klee One で表示（ロゴの画像は無いため、題名の文字をそのまま使用）
+- トップ・家・3つの過ごし方・動物と話せる猫の画像を、`F:\app_neko\.claude\worktrees\days-0808\unity\captures/` の2026年12月のゲーム画面（game-ferry・game-rain・game-days・home-plays・harbour・treasures）に差し替え
+- 島の風景の切り替え（9か所）は2026-11-12の画像のまま

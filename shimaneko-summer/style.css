@@ -46,3 +46,10 @@
 @media(max-width:1100px){.days{padding:80px 6%}.days-inner{grid-template-columns:1fr 1fr}.home-grid{gap:14px}}
 @media(max-width:760px){.home-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:10px}.home-grid .home-main{grid-column:1/-1;grid-row:auto}.home-grid .photo-button img{aspect-ratio:16/10;height:auto}.days{padding:62px 7%}.days-inner{display:block}.days-heading h2{font-size:34px;line-height:1.5}.days-heading>p:not(.eyebrow){font-size:11px;margin-top:18px}.days-timeline{margin:28px 0 22px;gap:12px;font-size:10px}.days-timeline b{font-size:26px}.days-list li{grid-template-columns:38px 1fr;padding:17px 0}.days-list li>span{font-size:22px}.days-list h3{font-size:16px}.days-list p{font-size:11px}.island-selector button{padding:10px 0}.island-panel .photo-button img{aspect-ratio:4/3}}
 .encounter-card .photo-button img{aspect-ratio:16/10}
+
+/* 2026-12 title: 猫と夏の日 in the game's Klee One */
+.hero h1,.brand span,.closing>a{font-family:"Klee One",var(--serif);font-weight:600}
+.hero h1{letter-spacing:.08em}
+.hero-subtitle{font-family:"Klee One",var(--serif);font-weight:600;font-size:15px;letter-spacing:.1em;color:var(--blue);margin-top:-2px}
+.day-item .photo-button img,.encounter-card .photo-button img,.home-grid .home-main img{aspect-ratio:16/9}
+@media(max-width:760px){.hero-subtitle{font-size:13px}}
