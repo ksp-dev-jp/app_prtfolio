@@ -42,10 +42,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .status{display:flex;align-items:center;gap:9px;font-size:10px;color:#c9bfaf;margin-top:20px;letter-spacing:.06em}
 .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--shu);flex-shrink:0}
 .sep{opacity:.5}
-.tanzaku{position:relative;flex-shrink:0;writing-mode:vertical-rl;background:linear-gradient(160deg,#f7f1e3,#e9dfc9 70%,#e2d6bd);color:#141114;padding:34px 22px 64px;border-radius:2px;box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 0 0 1px rgba(120,95,60,.25);font-family:var(--brush);font-weight:400;font-size:clamp(64px,7.4vw,108px);line-height:1;letter-spacing:.08em;margin-right:2%}
-.tanzaku:before{content:"";position:absolute;inset:8px;border:1px solid rgba(150,120,70,.25);pointer-events:none}
-.tanzaku-seal{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);writing-mode:vertical-rl;background:var(--shu);color:#fbefe5;font-size:11px;letter-spacing:.05em;padding:5px 3px;border-radius:2px;line-height:1.1}
 .hero-note{position:absolute;right:5%;bottom:18px;font-size:9px;color:#bcb2a3;letter-spacing:.1em}
+.title-logo{position:relative;flex-shrink:0;display:flex;align-items:flex-start;gap:18px;margin-right:1%}
+.title-logo h1{margin:0;line-height:0}
+.title-logo img{height:min(74svh,720px);width:auto;filter:drop-shadow(0 0 10px rgba(4,4,10,.85)) drop-shadow(0 2px 3px rgba(0,0,0,.9))}
+.title-sub{writing-mode:vertical-rl;font-family:var(--brush);font-size:clamp(18px,1.9vw,26px);letter-spacing:.18em;color:#e6dcc4;text-shadow:0 0 6px rgba(0,0,0,.95);margin-top:34%}
 @keyframes settle{from{opacity:.4;transform:scale(1.07)}to{opacity:1;transform:scale(1.03)}}
 
 /* sections */
@@ -180,11 +181,12 @@ dialog>p{font-size:10px;color:var(--muted);margin-top:8px}
   .hero-shade{background:linear-gradient(0deg,rgba(14,10,18,.94) 0%,rgba(14,10,18,.55) 42%,rgba(14,10,18,.05) 75%)}
   .hero-bg{object-position:58% 50%}
   .hero-inner{flex-direction:column-reverse;align-items:flex-start;padding:84px 7% 60px;gap:26px}
-  .tanzaku{font-size:64px;padding:22px 14px 50px;margin:0;align-self:flex-end}
-  .tanzaku-seal{font-size:9px;bottom:12px}
-  .hero-tagline{font-size:34px;margin-top:14px}
+      .hero-tagline{font-size:34px;margin-top:14px}
   .hero-description{font-size:12px}
   .hero-description br{display:none}
+  .title-logo{align-self:flex-end;margin:0;gap:10px}
+  .title-logo img{height:44svh;max-height:360px}
+  .title-sub{font-size:15px;margin-top:40%}
   .hero-note{left:7%;right:auto;bottom:16px}
   .section{padding:66px 7%}
   .band{padding:66px 7%}
